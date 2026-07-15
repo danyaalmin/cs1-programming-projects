@@ -1,0 +1,26 @@
+Danya Almintakh
+CS 1337-503
+Program 4b
+10/28/2022
+=======================
+Enter the filename: Save1.txt
+..........
+.XXX..XXX.
+.XVX..XDX.
+.XX....XX.
+..X.A..X..
+..X....X..
+.XX....XX.
+.XGX..XWX.
+.XXX..XXX.
+..........
+
+W:Wolf
+V:Vampire
+D:Dragon
+G:Giant
+
+
+A:Arthur! King of the Britains!
+To Seek the Holy Grail!
+What do you mean? An African or European swallow?

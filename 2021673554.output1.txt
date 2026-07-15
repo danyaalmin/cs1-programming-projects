@@ -1,0 +1,94 @@
+Danya Almintakh
+CS 1337-503
+Program 1
+=======================
+Bubble Sort
+Before
+Array[0]=45
+Array[1]=16
+Array[2]=98
+Array[3]=95
+Array[4]=84
+Array[5]=50
+Array[6]=90
+Array[7]=31
+Array[8]=5
+Array[9]=57
+-----
+After
+Array[0]=5
+Array[1]=16
+Array[2]=31
+Array[3]=45
+Array[4]=50
+Array[5]=57
+Array[6]=84
+Array[7]=90
+Array[8]=95
+Array[9]=98
+-----
+########################
+
+Selection Sort
+Before
+Array[0]=89
+Array[1]=52
+Array[2]=6
+Array[3]=53
+Array[4]=29
+Array[5]=13
+Array[6]=67
+Array[7]=58
+Array[8]=61
+Array[9]=39
+-----
+After
+Array[0]=6
+Array[1]=13
+Array[2]=29
+Array[3]=39
+Array[4]=52
+Array[5]=53
+Array[6]=58
+Array[7]=61
+Array[8]=67
+Array[9]=89
+-----
+########################
+
+Linear Search
+Array[0]=85
+Array[1]=17
+Array[2]=67
+Array[3]=95
+Array[4]=40
+Array[5]=62
+Array[6]=24
+Array[7]=11
+Array[8]=12
+Array[9]=48
+-----
+Target:62   Index:5
+########################
+
+Binary Search
+Array[0]=2
+Array[1]=12
+Array[2]=14
+Array[3]=21
+Array[4]=23
+Array[5]=74
+Array[6]=76
+Array[7]=88
+Array[8]=89
+Array[9]=99
+-----
+Target:23   Index:4
+########################
+
+Benchmarks
+Test Linear Search
+Elapsed = 960 ms
+Test Binary Search
+Elapsed = 103 ms
+########################
